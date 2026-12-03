@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TFT AI Studio – Your Intelligent Teamfight Tactics Companion</title>
+  <meta name="title-en" content="TFT AI Studio – Your Intelligent Teamfight Tactics Companion" />
+  <meta name="title-vi" content="TFT AI Studio – Trợ lý Đấu Trường Chân Lý thông minh" />
+  <meta name="description" content="TFT AI Studio is a free, personal Windows companion app for Teamfight Tactics: champion, item and augment reference, team builder, match history and statistics from the Riot API, a static reference overlay and a Vietnamese AI coach." />
+  <meta property="og:title" content="TFT AI Studio" />
+  <meta property="og:description" content="Your Intelligent Teamfight Tactics Companion – personal, non-commercial Windows app." />
+  <meta property="og:image" content="assets/img/dashboard.jpg" />
+  <link rel="icon" href="assets/img/icon.png" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg width="28" height="32" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 28.5 8.8v16.4L15 33 1.5 25.2V8.8z" fill="#0a111d" stroke="#c8aa6e" stroke-width="1.4"/><path d="M15 7.5 23 12v9.6L15 26 7 21.6V12z" fill="none" stroke="#785a28"/><path d="M15 11.5 19.5 14v5.6L15 22l-4.5-2.4V14z" fill="#0ac8b9"/></svg>
+      <span>TFT AI STUDIO<small>TEAMFIGHT TACTICS</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features"><span data-l="en">Features</span><span data-l="vi">Tính năng</span></a>
+      <a href="#preview"><span data-l="en">Preview</span><span data-l="vi">Giao diện</span></a>
+      <a href="#how"><span data-l="en">How it works</span><span data-l="vi">Cách dùng</span></a>
+      <a href="#riot-api">Riot API</a>
+      <a href="#compliance"><span data-l="en">Compliance</span><span data-l="vi">Tuân thủ</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Menu">MENU</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge b-beta"><span data-l="en">In active development · v0.1.0 preview</span><span data-l="vi">Đang phát triển · bản xem trước v0.1.0</span></span>
+        <h1>TFT AI Studio<em data-l="en">for Windows</em><em data-l="vi">cho Windows</em></h1>
+        <p class="slogan" data-l="en">Your Intelligent Teamfight Tactics Companion</p>
+        <p class="slogan" data-l="vi">Trợ lý Đấu Trường Chân Lý thông minh của bạn</p>
+        <p class="lead" data-l="en">A free, personal desktop app that helps a Vietnamese-speaking player study Teamfight Tactics: look up champions, items, traits and augments for the current set, plan boards in a team builder, review match history and rank progress from the Riot API, and ask an AI coach that runs locally on your own PC.</p>
+        <p class="lead" data-l="vi">Ứng dụng máy tính miễn phí, dùng cá nhân, giúp người chơi Việt Nam học Đấu Trường Chân Lý: tra cứu tướng, trang bị, tộc hệ và lõi nâng cấp của mùa hiện tại, dựng đội hình bằng Team Builder, xem lịch sử đấu và tiến độ rank qua Riot API, và hỏi AI Coach chạy ngay trên máy tính của bạn.</p>
+        <div class="cta">
+          <a class="btn gold" href="#features"><span data-l="en">Explore features</span><span data-l="vi">Xem tính năng</span></a>
+          <a class="btn" href="#riot-api"><span data-l="en">How we use the Riot API</span><span data-l="vi">Cách dùng Riot API</span></a>
+        </div>
+        <div class="status-line">
+          <span data-l="en">Non-commercial · No ads · No account required · Windows 10/11</span>
+          <span data-l="vi">Phi thương mại · Không quảng cáo · Không cần tạo tài khoản · Windows 10/11</span>
+        </div>
+      </div>
+      <div class="shot panel reveal">
+        <img src="assets/img/dashboard.jpg" width="1584" height="952" alt="TFT AI Studio home screen (real screenshot)" data-zoom />
+        <span class="cap" data-l="en">Real screenshot of the current build</span>
+        <span class="cap" data-l="vi">Ảnh chụp thật bản build hiện tại</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="eyebrow" data-l="en">What it does</div><div class="eyebrow" data-l="vi">Ứng dụng làm được gì</div>
+      <h2 data-l="en">Features</h2><h2 data-l="vi">Tính năng</h2>
+      <p class="lead" data-l="en">Every feature is labelled with its real status. "Available" means it runs in the current build; "Beta" means it runs but still needs testing in a live game; "In development" means it is not finished.</p>
+      <p class="lead" data-l="vi">Mỗi tính năng ghi rõ trạng thái thật. "Đã có" là chạy được trong bản hiện tại; "Beta" là chạy được nhưng chưa kiểm thử đầy đủ trong trận thật; "Đang phát triển" là chưa hoàn thành.</p>
+      <div class="features">
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/meta.jpg" alt="Meta team compositions screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-ok"><span data-l="en">Available</span><span data-l="vi">Đã có</span></span>
+            <h3 data-l="en">Meta Team Compositions</h3><h3 data-l="vi">Đội hình Meta</h3>
+            <p data-l="en">Aggregates the final boards of ranked matches played by top players into compositions with average placement, top-4 rate, play rate and sample size. S–D tiers are derived from average placement.</p>
+            <p data-l="vi">Tổng hợp bàn cờ cuối của các trận xếp hạng của người chơi bậc cao thành đội hình kèm thứ hạng trung bình, tỷ lệ top 4, tỷ lệ xuất hiện và số mẫu. Tier S–D tính từ thứ hạng trung bình.</p>
+            <span class="note" data-l="en">Data comes only from real matches fetched with the user's own Riot API key. No fabricated statistics.</span>
+            <span class="note" data-l="vi">Dữ liệu chỉ lấy từ trận thật bằng Riot API key của chính người dùng. Không có thống kê giả.</span></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/augments.jpg" alt="Augment tier list screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-ok"><span data-l="en">Available</span><span data-l="vi">Đã có</span></span>
+            <h3 data-l="en">Augment Tier Lists</h3><h3 data-l="vi">Xếp hạng lõi nâng cấp</h3>
+            <p data-l="en">Browse every augment of the set with Silver/Gold/Prismatic framing. Players assign their own S–D letter tiers or import an expert tier list.</p>
+            <p data-l="vi">Xem toàn bộ lõi của mùa với viền Bạc/Vàng/Kim Cương. Người chơi tự gán hạng chữ S–D hoặc nhập bảng xếp hạng của chuyên gia.</p>
+            <span class="note" data-l="en">No augment win rates or average placements are shown, in line with Riot policy.</span>
+            <span class="note" data-l="vi">Không hiển thị tỷ lệ thắng hay thứ hạng trung bình của lõi, đúng chính sách Riot.</span></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/champions.jpg" alt="Champion database screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-ok"><span data-l="en">Available</span><span data-l="vi">Đã có</span></span>
+            <h3 data-l="en">Item and Champion Database</h3><h3 data-l="vi">Dữ liệu tướng và trang bị</h3>
+            <p data-l="en">Champions, traits with activation breakpoints, items with a full combination grid, all in Vietnamese, updated automatically from Data Dragon and CommunityDragon.</p>
+            <p data-l="vi">Tướng, tộc hệ kèm mốc kích hoạt, trang bị kèm bảng ghép đồ, toàn bộ bằng tiếng Việt, tự cập nhật từ Data Dragon và CommunityDragon.</p>
+            <span class="note" data-l="en">For the newest set some details (abilities, stats) appear once CommunityDragon publishes them.</span>
+            <span class="note" data-l="vi">Với mùa mới nhất, một số chi tiết (kỹ năng, chỉ số) sẽ có khi CommunityDragon cập nhật.</span></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/builder.jpg" alt="Team builder screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-ok"><span data-l="en">Available</span><span data-l="vi">Đã có</span></span>
+            <h3 data-l="en">Interactive Team Builder</h3><h3 data-l="vi">Team Builder tương tác</h3>
+            <p data-l="en">Hexagonal 4×7 board with drag and drop, star levels, items, active traits and total cost, separate early/mid/late boards, notes, share codes and PNG export.</p>
+            <p data-l="vi">Bàn cờ lục giác 4×7 kéo thả, nâng sao, gắn trang bị, tính tộc hệ và tổng giá, đội hình đầu/giữa/cuối trận, ghi chú, mã chia sẻ và xuất ảnh PNG.</p></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/overlay-live.jpg" alt="Reference overlay and mini coach windows over the app" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-beta">Beta</span>
+            <h3 data-l="en">In-game Reference Overlay</h3><h3 data-l="vi">Overlay tham khảo trong game</h3>
+            <p data-l="en">A separate, transparent, click-through window that shows only static information prepared before the match: the pinned team plan, item recipes and augment tiers the player looks up manually.</p>
+            <p data-l="vi">Cửa sổ riêng, trong suốt, xuyên chuột, chỉ hiện thông tin tĩnh chuẩn bị trước trận: đội hình đã ghim, công thức đồ và xếp hạng lõi do người chơi tự tra.</p>
+            <span class="note" data-l="en">It never reads the game, does not detect offered augments and gives no live game-state advice.</span>
+            <span class="note" data-l="vi">Không đọc dữ liệu game, không tự nhận diện lõi và không tư vấn theo diễn biến trận.</span></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/coach.jpg" alt="AI coach screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-dev"><span data-l="en">In development</span><span data-l="vi">Đang phát triển</span></span>
+            <h3 data-l="en">Vietnamese AI Voice Assistant</h3><h3 data-l="vi">Trợ lý giọng nói AI tiếng Việt</h3>
+            <p data-l="en">The AI coach answers in Vietnamese and reads answers aloud with Windows voices. Push-to-talk and the microphone level meter work; local speech recognition is not finished yet.</p>
+            <p data-l="vi">AI Coach trả lời tiếng Việt và đọc câu trả lời bằng giọng Windows. Push-to-talk và đo mức micro đã có; nhận diện giọng nói local chưa hoàn thành.</p></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/ai.jpg" alt="Hybrid AI settings screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-beta">Beta</span>
+            <h3 data-l="en">Claude API and Local AI Integration</h3><h3 data-l="vi">Tích hợp Claude API và AI local</h3>
+            <p data-l="en">Local models through Ollama by default (free, offline). Optionally the user can add their own Anthropic Claude API key for deeper analysis, with a spending tracker and budget limits.</p>
+            <p data-l="vi">Mặc định dùng model local qua Ollama (miễn phí, offline). Tùy chọn thêm Claude API key của chính người dùng để phân tích sâu hơn, có theo dõi chi phí và giới hạn ngân sách.</p></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/stats.jpg" alt="Personal statistics screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-ok"><span data-l="en">Available</span><span data-l="vi">Đã có</span></span>
+            <h3 data-l="en">Match History and Personal Statistics</h3><h3 data-l="vi">Lịch sử đấu và thống kê cá nhân</h3>
+            <p data-l="en">Look up your own Riot ID to see rank, LP over time, recent matches, top-1/top-4 rate, average placement, most-played compositions and recurring mistakes that are visible in match data.</p>
+            <p data-l="vi">Nhập Riot ID của bạn để xem rank, biểu đồ LP, trận gần đây, tỷ lệ top 1/top 4, thứ hạng trung bình, đội hình hay chơi và lỗi lặp lại thấy được trong dữ liệu trận.</p></div>
+        </article>
+        <article class="feat panel reveal">
+          <div class="thumb"><img src="assets/img/video.jpg" alt="Video recording and analysis screen" loading="lazy" data-zoom /></div>
+          <div class="body"><span class="badge b-beta">Beta</span>
+            <h3 data-l="en">Post-game Video Analysis</h3><h3 data-l="vi">Phân tích video sau trận</h3>
+            <p data-l="en">Records your own gameplay with Windows Graphics Capture and hardware encoding, then, after the match, samples key frames for an AI review with timestamps and confidence levels.</p>
+            <p data-l="vi">Ghi lại trận của bạn bằng Windows Graphics Capture và mã hóa phần cứng; sau trận, chọn các khung hình quan trọng để AI nhận xét kèm mốc thời gian và mức độ chắc chắn.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="preview">
+    <div class="wrap">
+      <div class="eyebrow" data-l="en">Application preview</div><div class="eyebrow" data-l="vi">Giao diện ứng dụng</div>
+      <h2 data-l="en">Real screenshots</h2><h2 data-l="vi">Ảnh chụp thật</h2>
+      <p class="lead" data-l="en">Captured from the v0.1.0 Windows build on a development PC. Screens that need a Riot API key or a local AI model show their real empty states. Click any image to enlarge.</p>
+      <p class="lead" data-l="vi">Chụp từ bản Windows v0.1.0 trên máy phát triển. Màn hình cần Riot API key hoặc model AI local hiển thị đúng trạng thái trống thật. Bấm vào ảnh để phóng to.</p>
+      <div class="gallery">
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/dashboard.jpg" alt="Dashboard / Trang chủ" loading="lazy" /></button><figcaption>Dashboard</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/meta.jpg" alt="Meta compositions / Đội hình Meta" loading="lazy" /></button><figcaption data-l="en">Meta compositions</figcaption><figcaption data-l="vi">Đội hình Meta</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/augments.jpg" alt="Augment tiers / Xếp hạng lõi" loading="lazy" /></button><figcaption data-l="en">Augment tiers</figcaption><figcaption data-l="vi">Xếp hạng lõi nâng cấp</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/overlay-live.jpg" alt="Overlay windows / Overlay" loading="lazy" /></button><figcaption data-l="en">Mini coach overlay window</figcaption><figcaption data-l="vi">Cửa sổ AI Coach mini (overlay)</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/builder.jpg" alt="Team Builder" loading="lazy" /></button><figcaption>Team Builder</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/coach.jpg" alt="AI Coach" loading="lazy" /></button><figcaption>AI Coach</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/stats.jpg" alt="Personal statistics / Thống kê cá nhân" loading="lazy" /></button><figcaption data-l="en">Personal statistics</figcaption><figcaption data-l="vi">Thống kê cá nhân</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/video.jpg" alt="Video analysis / Phân tích video" loading="lazy" /></button><figcaption data-l="en">Video analysis</figcaption><figcaption data-l="vi">Phân tích video</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/items.jpg" alt="Items / Trang bị" loading="lazy" /></button><figcaption data-l="en">Items &amp; recipes</figcaption><figcaption data-l="vi">Trang bị &amp; công thức</figcaption></figure>
+        <figure class="reveal"><button type="button" data-zoom><img src="assets/img/traits.jpg" alt="Traits / Tộc hệ" loading="lazy" /></button><figcaption data-l="en">Traits</figcaption><figcaption data-l="vi">Tộc hệ</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="eyebrow" data-l="en">How it works</div><div class="eyebrow" data-l="vi">Cách hoạt động</div>
+      <h2 data-l="en">From install to improvement</h2><h2 data-l="vi">Từ cài đặt đến tiến bộ</h2>
+      <div class="steps">
+        <div class="step panel reveal"><div class="n">01</div><h3 data-l="en">Install the Windows app</h3><h3 data-l="vi">Cài ứng dụng Windows</h3><p data-l="en">A 7 MB installer. Game data downloads automatically on first launch. No sign-up.</p><p data-l="vi">Bộ cài 7 MB. Dữ liệu game tự tải ở lần mở đầu. Không cần đăng ký.</p></div>
+        <div class="step panel reveal"><div class="n">02</div><h3 data-l="en">Connect your Riot ID</h3><h3 data-l="vi">Kết nối Riot ID</h3><p data-l="en">Enter your own Riot ID and tagline. The app resolves it to your PUUID with ACCOUNT-V1.</p><p data-l="vi">Nhập Riot ID và tagline của bạn. Ứng dụng đổi sang PUUID bằng ACCOUNT-V1.</p></div>
+        <div class="step panel reveal"><div class="n">03</div><h3 data-l="en">Study compositions</h3><h3 data-l="vi">Học đội hình và kiến thức</h3><p data-l="en">Browse meta compositions, champions, items, traits and augments, then plan your board.</p><p data-l="vi">Xem đội hình meta, tướng, trang bị, tộc hệ, lõi rồi lên kế hoạch bàn cờ.</p></div>
+        <div class="step panel reveal"><div class="n">04</div><h3 data-l="en">Use the allowed overlay</h3><h3 data-l="vi">Dùng overlay được phép</h3><p data-l="en">Pin your prepared plan. The overlay only shows static, pre-game reference information.</p><p data-l="vi">Ghim kế hoạch đã chuẩn bị. Overlay chỉ hiện thông tin tham khảo tĩnh có trước trận.</p></div>
+        <div class="step panel reveal"><div class="n">05</div><h3 data-l="en">Review after the match</h3><h3 data-l="vi">Phân tích sau trận</h3><p data-l="en">Sync finished matches with TFT-MATCH-V1 and review your recording with the AI coach.</p><p data-l="vi">Đồng bộ trận đã xong bằng TFT-MATCH-V1 và xem lại video cùng AI Coach.</p></div>
+        <div class="step panel reveal"><div class="n">06</div><h3 data-l="en">Improve game by game</h3><h3 data-l="vi">Tiến bộ qua từng trận</h3><p data-l="en">Track placement, LP and recurring mistakes over days, weeks and patches.</p><p data-l="vi">Theo dõi thứ hạng, LP và lỗi lặp lại theo ngày, tuần và phiên bản.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="riot-api">
+    <div class="wrap">
+      <div class="eyebrow">Riot Games API</div>
+      <h2 data-l="en">How the Riot API is used</h2><h2 data-l="vi">Cách sử dụng Riot API</h2>
+      <p class="lead" data-l="en">TFT AI Studio is a personal, non-commercial tool. It calls the Riot API directly from the user's PC with a Personal API key, respects the published rate limits (20 requests/second, 100 requests/2 minutes) with automatic back-off, and caches results locally in SQLite so each match is downloaded once. There is no server and no shared database.</p>
+      <p class="lead" data-l="vi">TFT AI Studio là công cụ cá nhân, phi thương mại. Ứng dụng gọi Riot API trực tiếp từ máy người dùng bằng Personal API key, tuân thủ giới hạn tốc độ (20 request/giây, 100 request/2 phút) có tự lùi khi chạm giới hạn, và lưu đệm cục bộ trong SQLite để mỗi trận chỉ tải một lần. Không có máy chủ, không có cơ sở dữ liệu dùng chung.</p>
+      <div class="table-wrap panel">
+        <table>
+          <thead><tr><th>API</th><th data-l="en">Endpoints</th><th data-l="vi">Endpoint</th><th data-l="en">Purpose</th><th data-l="vi">Mục đích</th></tr></thead>
+          <tbody>
+            <tr><td>ACCOUNT-V1</td><td><code>/riot/account/v1/accounts/by-riot-id/{gameName}/{tagLine}</code></td>
+              <td><span data-l="en">Resolve the Riot ID the user types to a PUUID.</span><span data-l="vi">Đổi Riot ID người dùng nhập sang PUUID.</span></td></tr>
+            <tr><td>TFT-LEAGUE-V1</td><td><code>/tft/league/v1/by-puuid/{puuid}</code><br /><code>/tft/league/v1/challenger|grandmaster|master</code><br /><code>/tft/league/v1/entries/{tier}/{division}</code></td>
+              <td><span data-l="en">Show the user's rank, tier, LP, wins and losses, and record LP over time. Select a small sample of high-ranked players whose public ranked matches are aggregated into composition statistics.</span><span data-l="vi">Hiển thị rank, bậc, LP, thắng/thua của người dùng và ghi lại LP theo thời gian. Chọn một nhóm nhỏ người chơi bậc cao để tổng hợp thống kê đội hình từ trận xếp hạng công khai của họ.</span></td></tr>
+            <tr><td>TFT-MATCH-V1</td><td><code>/tft/match/v1/matches/by-puuid/{puuid}/ids</code><br /><code>/tft/match/v1/matches/{matchId}</code></td>
+              <td><span data-l="en">Match history, placements, final boards, items and traits for personal statistics, post-game review and aggregated composition statistics.</span><span data-l="vi">Lịch sử đấu, thứ hạng, bàn cờ cuối, trang bị và tộc hệ để làm thống kê cá nhân, phân tích sau trận và thống kê đội hình tổng hợp.</span></td></tr>
+            <tr><td>TFT-STATUS-V1</td><td><code>/tft/status/v1/platform-data</code></td>
+              <td><span data-l="en">Show whether the selected server is online or under maintenance.</span><span data-l="vi">Hiển thị máy chủ đang hoạt động hay bảo trì.</span></td></tr>
+            <tr><td>TFT-SUMMONER-V1</td><td>—</td>
+              <td><span data-l="en">Not used. Rank is read with TFT-LEAGUE-V1 by PUUID.</span><span data-l="vi">Không sử dụng. Rank được đọc bằng TFT-LEAGUE-V1 theo PUUID.</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead" style="margin-top:20px" data-l="en">Aggregated statistics never identify other players: only placements, units, items and traits are counted, and the app shows no per-player lookup of anyone except the user's own accounts. Default server: Vietnam (VN2, regional routing SEA / ASIA).</p>
+      <p class="lead" style="margin-top:20px" data-l="vi">Thống kê tổng hợp không nhận diện người chơi khác: chỉ đếm thứ hạng, tướng, trang bị và tộc hệ; ứng dụng không cho tra cứu người chơi khác ngoài tài khoản của chính người dùng. Máy chủ mặc định: Việt Nam (VN2, định tuyến SEA / ASIA).</p>
+    </div>
+  </section>
+
+  <section id="compliance">
+    <div class="wrap">
+      <div class="eyebrow" data-l="en">Riot Games policies</div><div class="eyebrow" data-l="vi">Chính sách Riot Games</div>
+      <h2 data-l="en">Compliance and scope</h2><h2 data-l="vi">Tuân thủ và phạm vi</h2>
+      <div class="split">
+        <div class="panel"><ul class="checks">
+          <li><span data-l="en">Personal, non-commercial use. Free, no ads, no paid tier.</span><span data-l="vi">Dùng cá nhân, phi thương mại. Miễn phí, không quảng cáo, không bản trả phí.</span></li>
+          <li><span data-l="en">Follows the Riot Games Developer Policies and Terms.</span><span data-l="vi">Tuân thủ Chính sách và Điều khoản nhà phát triển của Riot Games.</span></li>
+          <li><span data-l="en">Overlay shows only static information available before the match.</span><span data-l="vi">Overlay chỉ hiện thông tin tĩnh có trước trận.</span></li>
+          <li><span data-l="en">AI coaching is pre-game study and post-game review. In-game it only answers general knowledge questions.</span><span data-l="vi">AI Coach dùng để học trước trận và phân tích sau trận. Trong trận chỉ trả lời kiến thức chung.</span></li>
+          <li><span data-l="en">The API key is entered by the user and stored in Windows Credential Manager; it is never shipped inside the app.</span><span data-l="vi">API key do người dùng nhập, lưu trong Windows Credential Manager; không bao giờ đóng gói trong ứng dụng.</span></li>
+        </ul></div>
+        <div class="panel"><ul class="checks no">
+          <li><span data-l="en">Does not play the game automatically or control the mouse or keyboard.</span><span data-l="vi">Không tự động chơi, không điều khiển chuột hay bàn phím.</span></li>
+          <li><span data-l="en">Does not read or write game memory and does not inject DLLs or hook the game.</span><span data-l="vi">Không đọc/ghi bộ nhớ game, không inject DLL, không hook game.</span></li>
+          <li><span data-l="en">Does not interact with or bypass Vanguard.</span><span data-l="vi">Không can thiệp hay vượt Vanguard.</span></li>
+          <li><span data-l="en">Does not collect hidden opponent information or scout opponents.</span><span data-l="vi">Không thu thập thông tin ẩn của đối thủ, không theo dõi đối thủ.</span></li>
+          <li><span data-l="en">Does not give advice based on the live game state, and does not use OCR or screen reading during matches.</span><span data-l="vi">Không tư vấn theo trạng thái trận đang diễn ra, không dùng OCR hay đọc màn hình trong trận.</span></li>
+          <li><span data-l="en">Does not display augment win rates or offer MMR/Elo calculators.</span><span data-l="vi">Không hiển thị tỷ lệ thắng của lõi, không có công cụ tính MMR/Elo.</span></li>
+        </ul></div>
+      </div>
+      <div class="disclaimer">TFT AI Studio isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>TFT AI Studio</h4>
+        <p data-l="en">A personal Teamfight Tactics companion for Windows, built and maintained by one developer in Vietnam. The application source code is private; this website's source is public.</p>
+        <p data-l="vi">Trợ lý Đấu Trường Chân Lý cá nhân cho Windows do một nhà phát triển tại Việt Nam xây dựng và duy trì. Mã nguồn ứng dụng để riêng tư; mã nguồn website này công khai.</p>
+      </div>
+      <div>
+        <h4 data-l="en">Legal</h4><h4 data-l="vi">Pháp lý</h4>
+        <ul>
+          <li><a href="privacy.html"><span data-l="en">Privacy Policy</span><span data-l="vi">Chính sách bảo mật</span></a></li>
+          <li><a href="terms.html"><span data-l="en">Terms of Use</span><span data-l="vi">Điều khoản sử dụng</span></a></li>
+          <li><a href="https://developer.riotgames.com/policies/general" rel="noopener" target="_blank">Riot Developer Policies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-l="en">Contact</h4><h4 data-l="vi">Liên hệ</h4>
+        <ul>
+          <li><a href="https://github.com/phamnangtuan211996-ops" rel="noopener" target="_blank">GitHub: phamnangtuan211996-ops</a></li>
+          <li><a href="https://github.com/phamnangtuan211996-ops/tft-ai-studio-website/issues" rel="noopener" target="_blank"><span data-l="en">Questions &amp; feedback (GitHub Issues)</span><span data-l="vi">Câu hỏi &amp; góp ý (GitHub Issues)</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> TFT AI Studio. TFT AI Studio isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</div>
+  </div>
+</footer>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot">
+  <button class="close" type="button">ESC ✕</button>
+  <img alt="" />
+  <p></p>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

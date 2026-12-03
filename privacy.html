@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy – TFT AI Studio</title>
+  <meta name="title-en" content="Privacy Policy – TFT AI Studio" />
+  <meta name="title-vi" content="Chính sách bảo mật – TFT AI Studio" />
+  <link rel="icon" href="assets/img/icon.png" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><svg width="28" height="32" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 28.5 8.8v16.4L15 33 1.5 25.2V8.8z" fill="#0a111d" stroke="#c8aa6e" stroke-width="1.4"/><path d="M15 11.5 19.5 14v5.6L15 22l-4.5-2.4V14z" fill="#0ac8b9"/></svg><span>TFT AI STUDIO<small>TEAMFIGHT TACTICS</small></span></a>
+    <nav class="nav doc-nav" aria-label="Main"><a href="./"><span data-l="en">Home</span><span data-l="vi">Trang chủ</span></a><a href="terms.html"><span data-l="en">Terms</span><span data-l="vi">Điều khoản</span></a></nav>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-set-lang="en" aria-pressed="true">EN</button><button type="button" data-set-lang="vi" aria-pressed="false">VI</button></div>
+  </div>
+</header>
+<main class="doc">
+  <div data-l="en">
+    <div class="eyebrow">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: 4 December 2026 · Applies to the TFT AI Studio Windows application (v0.1.0 and later) and this website.</p>
+
+    <h2>1. Summary</h2>
+    <p>TFT AI Studio is a personal, non-commercial desktop application. It has no user accounts, no developer-operated server, no analytics and no advertising. Data the app uses is stored on your own computer. The developer does not receive, collect or sell any of your data.</p>
+
+    <h2>2. Data stored on your computer</h2>
+    <ul>
+      <li><b>Settings and preferences</b> (language, overlay position, hotkeys, AI settings, budget limits).</li>
+      <li><b>Game reference data</b> downloaded from Riot Data Dragon and CommunityDragon, plus a cache of champion and item images.</li>
+      <li><b>Riot account data you add</b>: the Riot ID and tagline you type, the PUUID returned by the Riot API, your rank/LP history, and match data for your matches and for the sampled high-ranked matches used for aggregate statistics.</li>
+      <li><b>Team compositions, notes and augment tiers</b> you create.</li>
+      <li><b>AI conversation history</b> (optional – a "do not save history" option is available) and a log of AI requests with token counts and estimated cost.</li>
+      <li><b>Gameplay recordings</b> you choose to make, saved as MP4 files in a folder you select.</li>
+    </ul>
+    <p>This data is kept in a local SQLite database under your Windows user profile (default <code>%APPDATA%\com.tftaistudio.app</code>, changeable in Settings) and is not uploaded anywhere by the app.</p>
+
+    <h2>3. API keys and secrets</h2>
+    <p>Your Riot API key, optional Anthropic API key and optional Ollama access token are stored in <b>Windows Credential Manager</b>. They are never written to the source code, logs or the user interface, are never sent to the developer, and are only sent to the official service they belong to (Riot Games API or Anthropic API) over HTTPS. You can replace or delete them at any time in the app.</p>
+
+    <h2>4. Data sent to third parties</h2>
+    <ul>
+      <li><b>Riot Games API</b> (api.riotgames.com) – requests contain your API key and the Riot ID / PUUID / match IDs needed to fetch account, rank and match data. Riot's own privacy notice applies.</li>
+      <li><b>Data Dragon and CommunityDragon</b> – public game-data downloads. As with any web request, these services may see your IP address.</li>
+      <li><b>Ollama (local AI)</b> – questions are sent to the Ollama server you configure, by default on your own computer (127.0.0.1). If you point it to another machine on your LAN or Tailscale network, data goes to that machine only.</li>
+      <li><b>Anthropic Claude API (optional, off by default)</b> – only if you enter your own Anthropic API key and enable the Claude or Hybrid mode. Then the app sends: your question, short relevant TFT reference text, a short summary of the conversation, results of tools Claude asks for (for example a summary of your own match statistics or aggregate meta statistics), and – only when you start a post-game video analysis with Claude – selected still frames from your recording. Full videos and in-game screenshots are never sent. Anthropic processes this data under its own terms and privacy policy; the app does not control Anthropic's retention.</li>
+    </ul>
+    <p>The app does not send data to any other service and contains no telemetry.</p>
+
+    <h2>5. Purpose of use</h2>
+    <p>Data is used only to provide the app's features to you: game reference, team planning, your personal statistics and match history, aggregate composition statistics, the AI coach and post-game review.</p>
+
+    <h2>6. Retention and deletion</h2>
+    <ul>
+      <li>Data stays on your computer until you delete it. Uninstalling the app does not remove the data folder, so you can reinstall without losing it.</li>
+      <li>In the app you can remove Riot accounts, delete conversation history, clear the image cache, delete recordings and delete API keys.</li>
+      <li>To remove everything, uninstall the app and delete the data folder above and the "TFT AI Studio" entries in Windows Credential Manager.</li>
+    </ul>
+
+    <h2>7. Other players' data</h2>
+    <p>Match data from the Riot API includes the other participants of a match. The app uses it only to show the match as it happened and to count placements, units, items and traits for aggregate statistics. It does not provide lookups of other players, does not track opponents and does not de-anonymize anyone.</p>
+
+    <h2>8. This website</h2>
+    <p>This site is a static page hosted on GitHub Pages. It sets no cookies and uses no analytics; it only stores your language choice in your browser's local storage. GitHub may process technical data such as IP addresses under the GitHub Privacy Statement.</p>
+
+    <h2>9. Selling data</h2>
+    <p>The developer does not sell, rent or share user data. The app is free and has no advertising.</p>
+
+    <h2>10. Changes and contact</h2>
+    <p>Changes to this policy will be published on this page with a new date. Questions: open an issue at <a href="https://github.com/phamnangtuan211996-ops/tft-ai-studio-website/issues">github.com/phamnangtuan211996-ops/tft-ai-studio-website/issues</a>.</p>
+  </div>
+
+  <div data-l="vi">
+    <div class="eyebrow">Pháp lý</div>
+    <h1>Chính sách bảo mật</h1>
+    <p class="meta">Cập nhật: 04/12/2026 · Áp dụng cho ứng dụng Windows TFT AI Studio (v0.1.0 trở lên) và website này.</p>
+
+    <h2>1. Tóm tắt</h2>
+    <p>TFT AI Studio là ứng dụng máy tính dùng cá nhân, phi thương mại. Ứng dụng không có tài khoản người dùng, không có máy chủ của nhà phát triển, không có công cụ phân tích hay quảng cáo. Dữ liệu ứng dụng sử dụng được lưu trên máy tính của bạn. Nhà phát triển không nhận, không thu thập và không bán dữ liệu của bạn.</p>
+
+    <h2>2. Dữ liệu lưu trên máy của bạn</h2>
+    <ul>
+      <li><b>Cài đặt</b> (ngôn ngữ, vị trí overlay, phím tắt, cấu hình AI, giới hạn ngân sách).</li>
+      <li><b>Dữ liệu tham khảo game</b> tải từ Riot Data Dragon và CommunityDragon, cùng bộ nhớ đệm hình tướng và trang bị.</li>
+      <li><b>Dữ liệu tài khoản Riot bạn thêm</b>: Riot ID và tagline bạn nhập, PUUID do Riot API trả về, lịch sử rank/LP, dữ liệu các trận của bạn và các trận bậc cao được lấy mẫu để làm thống kê tổng hợp.</li>
+      <li><b>Đội hình, ghi chú và xếp hạng lõi</b> do bạn tạo.</li>
+      <li><b>Lịch sử hội thoại AI</b> (tùy chọn – có chế độ "không lưu lịch sử") và nhật ký yêu cầu AI gồm số token và chi phí ước tính.</li>
+      <li><b>Video ghi trận</b> bạn chủ động ghi, lưu dạng MP4 trong thư mục bạn chọn.</li>
+    </ul>
+    <p>Dữ liệu nằm trong CSDL SQLite cục bộ dưới hồ sơ người dùng Windows (mặc định <code>%APPDATA%\com.tftaistudio.app</code>, đổi được trong Cài đặt) và ứng dụng không tải lên bất kỳ đâu.</p>
+
+    <h2>3. API key và bí mật</h2>
+    <p>Riot API key, Anthropic API key (tùy chọn) và token Ollama (tùy chọn) được lưu trong <b>Windows Credential Manager</b>. Chúng không nằm trong mã nguồn, log hay giao diện, không gửi cho nhà phát triển và chỉ được gửi qua HTTPS tới đúng dịch vụ chính thức tương ứng (Riot Games API hoặc Anthropic API). Bạn có thể thay hoặc xóa bất cứ lúc nào trong ứng dụng.</p>
+
+    <h2>4. Dữ liệu gửi tới bên thứ ba</h2>
+    <ul>
+      <li><b>Riot Games API</b> (api.riotgames.com) – yêu cầu chứa API key và Riot ID / PUUID / mã trận cần để lấy dữ liệu tài khoản, rank, trận đấu. Áp dụng chính sách bảo mật của Riot.</li>
+      <li><b>Data Dragon và CommunityDragon</b> – tải dữ liệu game công khai. Như mọi yêu cầu web, các dịch vụ này có thể thấy địa chỉ IP của bạn.</li>
+      <li><b>Ollama (AI local)</b> – câu hỏi gửi tới máy chủ Ollama bạn cấu hình, mặc định chính là máy của bạn (127.0.0.1). Nếu bạn trỏ tới máy khác trong mạng LAN/Tailscale, dữ liệu chỉ đi tới máy đó.</li>
+      <li><b>Anthropic Claude API (tùy chọn, mặc định tắt)</b> – chỉ khi bạn nhập API key Anthropic của chính bạn và bật chế độ Claude hoặc Hybrid. Khi đó ứng dụng gửi: câu hỏi, đoạn kiến thức TFT liên quan, tóm tắt ngắn hội thoại, kết quả các công cụ Claude yêu cầu (ví dụ tóm tắt thống kê trận của bạn hoặc thống kê meta tổng hợp), và – chỉ khi bạn bắt đầu phân tích video sau trận bằng Claude – một số khung hình tĩnh từ video. Không bao giờ gửi video đầy đủ hay ảnh chụp màn hình trong trận. Anthropic xử lý dữ liệu theo điều khoản và chính sách bảo mật của họ; ứng dụng không kiểm soát việc lưu trữ phía Anthropic.</li>
+    </ul>
+    <p>Ứng dụng không gửi dữ liệu tới dịch vụ nào khác và không có telemetry.</p>
+
+    <h2>5. Mục đích sử dụng</h2>
+    <p>Dữ liệu chỉ dùng để cung cấp tính năng cho bạn: tra cứu game, lên đội hình, thống kê và lịch sử đấu cá nhân, thống kê đội hình tổng hợp, AI Coach và phân tích sau trận.</p>
+
+    <h2>6. Lưu trữ và xóa dữ liệu</h2>
+    <ul>
+      <li>Dữ liệu ở trên máy bạn cho tới khi bạn xóa. Gỡ cài đặt không xóa thư mục dữ liệu, để bạn cài lại không mất dữ liệu.</li>
+      <li>Trong ứng dụng bạn có thể xóa tài khoản Riot đã thêm, xóa lịch sử hội thoại, xóa cache ảnh, xóa video và xóa API key.</li>
+      <li>Để xóa toàn bộ: gỡ ứng dụng, xóa thư mục dữ liệu nêu trên và các mục "TFT AI Studio" trong Windows Credential Manager.</li>
+    </ul>
+
+    <h2>7. Dữ liệu của người chơi khác</h2>
+    <p>Dữ liệu trận từ Riot API có thông tin những người cùng trận. Ứng dụng chỉ dùng để hiển thị trận đúng như đã diễn ra và đếm thứ hạng, tướng, trang bị, tộc hệ cho thống kê tổng hợp. Ứng dụng không cho tra cứu người chơi khác, không theo dõi đối thủ và không làm lộ danh tính ai.</p>
+
+    <h2>8. Website này</h2>
+    <p>Website là trang tĩnh trên GitHub Pages, không đặt cookie, không dùng công cụ phân tích; chỉ lưu lựa chọn ngôn ngữ trong local storage của trình duyệt. GitHub có thể xử lý dữ liệu kỹ thuật như địa chỉ IP theo Tuyên bố quyền riêng tư của GitHub.</p>
+
+    <h2>9. Bán dữ liệu</h2>
+    <p>Nhà phát triển không bán, cho thuê hay chia sẻ dữ liệu người dùng. Ứng dụng miễn phí và không có quảng cáo.</p>
+
+    <h2>10. Thay đổi và liên hệ</h2>
+    <p>Thay đổi chính sách sẽ được đăng tại trang này kèm ngày mới. Câu hỏi: tạo issue tại <a href="https://github.com/phamnangtuan211996-ops/tft-ai-studio-website/issues">github.com/phamnangtuan211996-ops/tft-ai-studio-website/issues</a>.</p>
+  </div>
+</main>
+<footer><div class="wrap"><div class="legal">TFT AI Studio isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</div></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
