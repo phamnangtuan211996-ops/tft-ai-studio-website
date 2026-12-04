@@ -39,7 +39,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="badge b-beta"><span data-l="en">In active development · v0.1.0 preview</span><span data-l="vi">Đang phát triển · bản xem trước v0.1.0</span></span>
+        <span class="badge b-beta"><span data-l="en">In active development · v0.1.3 preview</span><span data-l="vi">Đang phát triển · bản xem trước v0.1.3</span></span>
         <h1>TFT AI Studio<em data-l="en">for Windows</em><em data-l="vi">cho Windows</em></h1>
         <p class="slogan" data-l="en">Your Intelligent Teamfight Tactics Companion</p>
         <p class="slogan" data-l="vi">Trợ lý Đấu Trường Chân Lý thông minh của bạn</p>
@@ -47,6 +47,7 @@
         <p class="lead" data-l="vi">Ứng dụng máy tính miễn phí, dùng cá nhân, giúp người chơi Việt Nam học Đấu Trường Chân Lý: tra cứu tướng, trang bị, tộc hệ và lõi nâng cấp của mùa hiện tại, dựng đội hình bằng Team Builder, xem lịch sử đấu và tiến độ rank qua Riot API, và hỏi AI Coach chạy ngay trên máy tính của bạn.</p>
         <div class="cta">
           <a class="btn gold" href="#features"><span data-l="en">Explore features</span><span data-l="vi">Xem tính năng</span></a>
+          <a class="btn" href="https://github.com/phamnangtuan211996-ops/tft-ai-studio-website/releases/latest" rel="noopener" target="_blank"><span data-l="en">Download for Windows</span><span data-l="vi">Tải cho Windows</span></a>
           <a class="btn" href="#riot-api"><span data-l="en">How we use the Riot API</span><span data-l="vi">Cách dùng Riot API</span></a>
         </div>
         <div class="status-line">
@@ -114,10 +115,10 @@
         </article>
         <article class="feat panel reveal">
           <div class="thumb"><img src="assets/img/coach.jpg" alt="AI coach screen" loading="lazy" data-zoom /></div>
-          <div class="body"><span class="badge b-dev"><span data-l="en">In development</span><span data-l="vi">Đang phát triển</span></span>
+          <div class="body"><span class="badge b-beta">Beta</span>
             <h3 data-l="en">Vietnamese AI Voice Assistant</h3><h3 data-l="vi">Trợ lý giọng nói AI tiếng Việt</h3>
-            <p data-l="en">The AI coach answers in Vietnamese and reads answers aloud with Windows voices. Push-to-talk and the microphone level meter work; local speech recognition is not finished yet.</p>
-            <p data-l="vi">AI Coach trả lời tiếng Việt và đọc câu trả lời bằng giọng Windows. Push-to-talk và đo mức micro đã có; nhận diện giọng nói local chưa hoàn thành.</p></div>
+            <p data-l="en">Talk to the coach with push-to-talk. Speech recognition (whisper.cpp, GPU-accelerated) and a Vietnamese voice (Piper) run entirely on your PC, with a TFT term dictionary. Measured on an RTX 3060: about 0.16 s to transcribe a sentence and about 1.3 s from releasing the key to the first spoken word with a local 9B model. Not yet tested with a real microphone in a live game.</p>
+            <p data-l="vi">Nói chuyện với AI Coach bằng Push-to-Talk. Nhận diện giọng nói (whisper.cpp, tăng tốc GPU) và giọng đọc tiếng Việt (Piper) chạy hoàn toàn trên máy bạn, có từ điển thuật ngữ TFT. Đo trên RTX 3060: khoảng 0,16 giây nhận diện một câu và khoảng 1,3 giây từ lúc thả phím tới tiếng đầu tiên với model 9B local. Chưa kiểm thử với micro thật trong trận.</p></div>
         </article>
         <article class="feat panel reveal">
           <div class="thumb"><img src="assets/img/ai.jpg" alt="Hybrid AI settings screen" loading="lazy" data-zoom /></div>
@@ -148,8 +149,8 @@
     <div class="wrap">
       <div class="eyebrow" data-l="en">Application preview</div><div class="eyebrow" data-l="vi">Giao diện ứng dụng</div>
       <h2 data-l="en">Real screenshots</h2><h2 data-l="vi">Ảnh chụp thật</h2>
-      <p class="lead" data-l="en">Captured from the v0.1.0 Windows build on a development PC. Screens that need a Riot API key or a local AI model show their real empty states. Click any image to enlarge.</p>
-      <p class="lead" data-l="vi">Chụp từ bản Windows v0.1.0 trên máy phát triển. Màn hình cần Riot API key hoặc model AI local hiển thị đúng trạng thái trống thật. Bấm vào ảnh để phóng to.</p>
+      <p class="lead" data-l="en">Captured from the v0.1.3 Windows build on a development PC. Screens that need a Riot API key or a local AI model show their real empty states. Click any image to enlarge.</p>
+      <p class="lead" data-l="vi">Chụp từ bản Windows v0.1.3 trên máy phát triển. Màn hình cần Riot API key hoặc model AI local hiển thị đúng trạng thái trống thật. Bấm vào ảnh để phóng to.</p>
       <div class="gallery">
         <figure class="reveal"><button type="button" data-zoom><img src="assets/img/dashboard.jpg" alt="Dashboard / Trang chủ" loading="lazy" /></button><figcaption>Dashboard</figcaption></figure>
         <figure class="reveal"><button type="button" data-zoom><img src="assets/img/meta.jpg" alt="Meta compositions / Đội hình Meta" loading="lazy" /></button><figcaption data-l="en">Meta compositions</figcaption><figcaption data-l="vi">Đội hình Meta</figcaption></figure>
@@ -170,7 +171,7 @@
       <div class="eyebrow" data-l="en">How it works</div><div class="eyebrow" data-l="vi">Cách hoạt động</div>
       <h2 data-l="en">From install to improvement</h2><h2 data-l="vi">Từ cài đặt đến tiến bộ</h2>
       <div class="steps">
-        <div class="step panel reveal"><div class="n">01</div><h3 data-l="en">Install the Windows app</h3><h3 data-l="vi">Cài ứng dụng Windows</h3><p data-l="en">A 7 MB installer. Game data downloads automatically on first launch. No sign-up.</p><p data-l="vi">Bộ cài 7 MB. Dữ liệu game tự tải ở lần mở đầu. Không cần đăng ký.</p></div>
+        <div class="step panel reveal"><div class="n">01</div><h3 data-l="en">Install the Windows app</h3><h3 data-l="vi">Cài ứng dụng Windows</h3><p data-l="en">An 8 MB installer with signed automatic updates. Game data downloads automatically on first launch. No sign-up.</p><p data-l="vi">Bộ cài 8 MB, tự cập nhật có chữ ký số. Dữ liệu game tự tải ở lần mở đầu. Không cần đăng ký.</p></div>
         <div class="step panel reveal"><div class="n">02</div><h3 data-l="en">Connect your Riot ID</h3><h3 data-l="vi">Kết nối Riot ID</h3><p data-l="en">Enter your own Riot ID and tagline. The app resolves it to your PUUID with ACCOUNT-V1.</p><p data-l="vi">Nhập Riot ID và tagline của bạn. Ứng dụng đổi sang PUUID bằng ACCOUNT-V1.</p></div>
         <div class="step panel reveal"><div class="n">03</div><h3 data-l="en">Study compositions</h3><h3 data-l="vi">Học đội hình và kiến thức</h3><p data-l="en">Browse meta compositions, champions, items, traits and augments, then plan your board.</p><p data-l="vi">Xem đội hình meta, tướng, trang bị, tộc hệ, lõi rồi lên kế hoạch bàn cờ.</p></div>
         <div class="step panel reveal"><div class="n">04</div><h3 data-l="en">Use the allowed overlay</h3><h3 data-l="vi">Dùng overlay được phép</h3><p data-l="en">Pin your prepared plan. The overlay only shows static, pre-game reference information.</p><p data-l="vi">Ghim kế hoạch đã chuẩn bị. Overlay chỉ hiện thông tin tham khảo tĩnh có trước trận.</p></div>
